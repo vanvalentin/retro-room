@@ -1,0 +1,14 @@
+---
+description: React and Vite implementation standards for Retro Room
+globs: src/**/*.{ts,tsx,css}
+alwaysApply: false
+---
+
+# React And Vite Standards
+
+- Keep TypeScript strict and fix type errors rather than suppressing them.
+- Prefer focused React components and plain hooks before adding new state libraries or dependencies.
+- Keep the app buildable with `npm run build` after meaningful code changes.
+- Use local component state for prototype behavior unless persistence or cross-client sync is being implemented.
+- Keep CSS readable and grouped by feature area. Avoid generated class names or large styling frameworks until there is a clear need.
+- Do not introduce paid or heavy infrastructure dependencies for MVP features without documenting the tradeoff.

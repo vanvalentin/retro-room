@@ -1,0 +1,14 @@
+---
+description: Realtime architecture and cost model for room features
+globs: "{src/**/*.{ts,tsx},supabase/**/*,server/**/*,docs/**/*.md}"
+alwaysApply: false
+---
+
+# Realtime Cost Model
+
+- Do not write avatar coordinates or transient reactions to the database on every movement frame.
+- Treat avatar position, online status, cursor-like presence, and reactions as ephemeral realtime presence events.
+- Persist durable retro data: rooms, participants, columns, notes, votes, timers/phases, action items, music options, and music votes.
+- Throttle movement updates around 8-12 updates per second and interpolate remote avatars client-side.
+- Keep collision and map movement client-side unless server authority becomes a real product requirement.
+- Prefer Supabase Realtime and Postgres before introducing a custom websocket/game server.

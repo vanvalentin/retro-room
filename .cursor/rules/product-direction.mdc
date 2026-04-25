@@ -1,0 +1,13 @@
+---
+description: Core product direction for Retro Room
+alwaysApply: true
+---
+
+# Product Direction
+
+- Build Retro Room as a playful Scrum retrospective room, not a video meeting replacement.
+- Preserve the low-infra goal: browser-first, no voice/video, and hosted/serverless services where possible.
+- Keep the experience Gather.town-inspired without copying proprietary Gather.town assets or branding.
+- Prefer desktop-first interactions for the game room. Mobile can be board-focused or read-only until movement is intentionally designed.
+- Treat fun interactions as support for the retro workflow: writing notes, grouping, voting, discussing, and creating action items.
+- Use curated YouTube live streams for music. Do not proxy, store, or redistribute audio.

@@ -1,0 +1,14 @@
+---
+description: Domain language and invariants for Retro Room
+globs: "{src/**/*.{ts,tsx},docs/**/*.md}"
+alwaysApply: false
+---
+
+# Retro Room Domain
+
+- Use these core terms consistently: room, participant, avatar, phase, template, column, note, vote, action item, music option.
+- Supported retro templates should include Classic, Start/Stop/Continue, Mad/Sad/Glad, and 4Ls unless a change explicitly narrows scope.
+- Core phases are Lobby, Writing, Grouping, Voting, Discussion, and Actions.
+- Voting should be facilitator-controllable, support a per-participant vote limit, and make top discussion tickets easy to identify.
+- Notes may be named or anonymous. Do not accidentally reveal anonymous authors through exports or UI metadata.
+- Exports should preserve the retro outcome: notes by column, vote counts, and action items with owners.
